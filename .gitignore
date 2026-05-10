@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# uv / venv
+.venv/
+.python-version
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets — CryptoHack のフラグや API トークンを誤ってコミットしないように
+.env
+.env.*
+flag.txt
+flag*.txt
+*.flag
+secrets/
