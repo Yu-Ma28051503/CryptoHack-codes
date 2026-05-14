@@ -13,8 +13,8 @@ uv sync
 新しい問題に取り掛かるときは `_template/` を該当カテゴリにコピーする:
 
 ```bash
-cp -r _template courses/general/xor/<challenge_name>
-uv run python courses/general/xor/<challenge_name>/solve.py
+cp -r _template courses/<course>/<challenge_name>
+uv run python courses/<course>/<challenge_name>/solve.py
 ```
 
 共通処理は `utils/` にまとめてあり、各 `solve.py` から import できる:
